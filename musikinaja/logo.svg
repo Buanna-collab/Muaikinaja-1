@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" role="img" aria-label="MUSIKINAJA! Your Music, Your World.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#713BFF"/><stop offset=".55" stop-color="#287BFF"/><stop offset="1" stop-color="#00D9D0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10 10) scale(.39)">
+    <rect width="512" height="512" rx="120" fill="url(#g)"/>
+    <g fill="#fff">
+      <rect x="96" y="196" width="56" height="170" rx="28"/><rect x="166" y="136" width="56" height="230" rx="28"/>
+      <rect x="236" y="226" width="56" height="140" rx="28" opacity=".92"/><rect x="306" y="136" width="56" height="230" rx="28"/>
+      <rect x="376" y="196" width="56" height="170" rx="28"/>
+    </g>
+  </g>
+  <text x="230" y="115" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff" letter-spacing="-2">MUSIKINAJA<tspan fill="#00D9D0">!</tspan></text>
+  <text x="234" y="163" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="34" font-weight="500" fill="#a9a9c6">Your Music, Your World.</text>
+</svg>
